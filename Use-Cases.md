@@ -4,8 +4,7 @@ Identify stakeholder visiting the system, the pages visited, and the expected in
 
 Use Case 1
 
-Stakeholder: 
+Stakeholder: 25 year old song professional, female 
 
-Objective: 
-
+Objective: User wants to sign up and login to the site 
 
