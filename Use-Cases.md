@@ -10,4 +10,12 @@ Stakeholder: 25 year old, young professional, female
 Objective: User wants to sign up and login to the site 
 
 
+***
+### Use Case 2 
+
+Stakeholder: 
+
+Objective: User wants to search for a table and chat with someone eating thai food 
+
+
 
