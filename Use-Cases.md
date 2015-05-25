@@ -25,14 +25,14 @@ Objective: User wants to search for a table and chat with someone eating Japanes
 
 Stakeholder: 
 
-Objective: login create table
+Objective: login and create table
 
 ***
 ### Use Case 4 
 
 Stakeholder: 
 
-Objective: group tables 
+Objective: login and create a group table
 
 ***
 ### Use Case 5 
